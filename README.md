@@ -1,8 +1,9 @@
 <div align="center">
   <h1>Studio Assistant</h1>
-  <p><strong>Change request classification and workflow automation</strong></p>
-  <p><a href="#overview">Overview</a> · <a href="#workflow">Workflow</a> · <a href="#my-contribution">My contribution</a> · <a href="#technology-stack">Technology stack</a></p>
+  <p><strong>AI-powered change request automation</strong></p>
 </div>
+
+---
 
 | Request classification | AI Auto | Request tracking |
 | :---: | :---: | :---: |
@@ -10,7 +11,7 @@
 
 ## Overview
 
-Studio Assistant helps teams classify, review, and track requests for change. It brings routine workflow steps into one place and lets teams see where each request stands.
+Studio Assistant is a portal for submitting, classifying, and tracking requests for change (RFCs). It uses machine learning to assign a primary category and an LLM to suggest a subcategory. AI Auto executes requests and tracks them through closure.
 
 ## Workflow
 

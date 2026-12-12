@@ -13,16 +13,19 @@ Studio Assistant helps teams classify, review, and track requests for change. It
 ```mermaid
 flowchart LR
     A[Submit request] --> B[Classify request]
-    B --> C[Review and approve]
-    C --> D[Execute approved work]
-    D --> E[Track closure]
+    B --> C{Execution mode}
+    C -->|AI Auto| D[Execute automatically]
+    C -->|Manual| E[Review and approve]
+    E --> F[Execute approved request]
+    D --> G[Track closure]
+    F --> G
 ```
 
 ## My contribution
 
 - Built a request classification pipeline that assigns categories and subcategories using machine learning and LLM prompting.
 - Developed portal features that let teams submit requests and track their status through review and closure.
-- Designed agent workflows that help validate and prepare requests for execution after human approval.
+- Designed agent workflows that validate and prepare requests for automatic or manual execution.
 
 ## Technology stack
 

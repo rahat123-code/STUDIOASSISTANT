@@ -41,7 +41,9 @@ flowchart LR
 
 - Built a request classification pipeline that assigns categories and subcategories using machine learning and LLM prompting.
 - Developed portal features that let teams submit requests and track their status through execution and closure.
-- Designed agent workflows that help validate and prepare requests for execution.
+- Built specialized agents for request validation, queue management, status updates, and notifications.
+- Created a Codex skill that downloads request attachments and adds the relevant details to the request description in the portal.
+- Designed a workflow that converts change requests into structured data, drafts SQL and PL/SQL scripts, and checks their syntax before execution.
 
 ## Technology stack
 

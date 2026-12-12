@@ -11,7 +11,7 @@
 
 ## Overview
 
-Studio Assistant is a portal for submitting, classifying, and tracking requests for change (RFCs). It uses machine learning to assign a primary category and an LLM to suggest a subcategory. AI Auto executes requests and tracks them through closure.
+Studio Assistant is a portal backed by Oracle Database that helps teams submit, classify, and track requests for change (RFCs) through closure. I built a two-stage pipeline that uses machine learning to assign the main category and a large language model to identify the subcategory. I also designed multi-agent workflows to validate requests and prepare them for execution.
 
 ## Workflow
 

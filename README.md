@@ -1,8 +1,12 @@
-# Studio Assistant
+<div align="center">
+  <h1>Studio Assistant</h1>
+  <p><strong>Change request classification and workflow automation</strong></p>
+  <p><a href="#overview">Overview</a> · <a href="#workflow">Workflow</a> · <a href="#my-contribution">My contribution</a> · <a href="#technology-stack">Technology stack</a></p>
+</div>
 
-**Change request classification and workflow automation**
-
-[Overview](#overview) · [Workflow](#workflow) · [My contribution](#my-contribution) · [Technology stack](#technology-stack)
+| Request classification | AI Auto | Request tracking |
+| :---: | :---: | :---: |
+| Assign categories and subcategories | Execute requests automatically | Follow each request through closure |
 
 ## Overview
 
@@ -16,6 +20,13 @@ flowchart LR
     B --> M["Execution mode: AI Auto"]
     M --> D[Execute request]
     D --> E[Track closure]
+
+    classDef standard fill:#DBEAFE,stroke:#2563EB,color:#172554,stroke-width:2px
+    classDef automatic fill:#CFFAFE,stroke:#0E7490,color:#083344,stroke-width:3px
+    classDef complete fill:#DCFCE7,stroke:#15803D,color:#14532D,stroke-width:2px
+    class A,B,D standard
+    class M automatic
+    class E complete
 ```
 
 ## My contribution

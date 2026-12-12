@@ -4,8 +4,8 @@ flowchart TB
     subgraph frame[" "]
         title[["Studio Assistant"]]
     end
-    style frame fill:#0A1532,stroke:#395F9D,stroke-width:3px
-    style title fill:#1B3970,stroke:#88C6F5,color:#F5FBFF,stroke-width:4px,font-size:34px,font-weight:bold,filter:drop-shadow(5px 6px 0px #071027)
+    style frame fill:#0A1532,stroke:#395F9D,stroke-width:5px
+    style title fill:#1B3970,stroke:#88C6F5,color:#F5FBFF,stroke-width:4px,font-size:34px,font-weight:bold
 ```
 
 <p align="center"><strong>AI-powered change request automation</strong></p>
